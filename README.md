@@ -10,8 +10,8 @@ Limites : données annuelles arrondies, marge d'erreur signalée de ±2 points p
 - Variation 2025 vs 2024 : **−1 point**
 - Variation 2025 vs 2019 : **−5 points**
 - Hexagone, Ensemble, 2025 : **7,5 %**
-- Écart Réunion–Hexagone en 2025 : **+8,5 points**
-- Maximum Réunion sur 2014–2025 : **26 % en 2014**
+- Écart Réunion–Hexagone en 2025 : +8,5 points
+- Maximum Réunion sur 2014–2025 : 26 % en 2014
 
 ## Organisation
 
